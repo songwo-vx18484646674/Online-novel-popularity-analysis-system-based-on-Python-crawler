@@ -3,35 +3,61 @@
 #### 介绍
 基于python爬虫的网络小说热度分析预测可视化系统，采用python，Django，vue，mysql，机器学习算法，随机森林回归算法，协同过滤算法，爬虫，数据分析预测等技术实现
 
-#### 软件架构
-软件架构说明
+## 01开发环境
+1.1 Python技术
+
+1.2 Django框架
+
+1.3 Hadoop，spark，hive
+
+1.4 Scrapy爬虫
+
+1.5 MySQL数据库
+
+1.6 B/S 结构
+
+1.7 Vue.js 技术
+
+1.8 随机森林回归算法
+
+1.9 协同过滤算法
+
+02系统功能模块
+亮点（爬虫【书旗中文网】、机器学习（随机森林回归算法）、协同过滤算法推荐、数据清洗，数据分析，数据预测、Echarts可视化看板）
+
+1、数据管理：爬虫信息列表展示。
+
+2、数据存储：mysql数据库。
+
+3、数据分析：大数据分析统计图表大屏
+
+4、数据预测：根据随机森林回归算法预测。
+
+5、智能推荐：基于用户的协同过滤算法推荐
 
 
-#### 安装教程
+## 03功能展示
+![输入图片说明](00.png)
+![输入图片说明](01.png)
+![输入图片说明](02.png)
+![输入图片说明](02-1.png)
+![输入图片说明](03.png)
+![输入图片说明](03-1.png)
+![输入图片说明](04.png)
+![输入图片说明](04-1.png)
+![输入图片说明](05.png)
+![输入图片说明](06.png)
+![输入图片说明](08.png)
+![输入图片说明](09.png)
+![输入图片说明](010.png)
+![输入图片说明](011.png)
+![输入图片说明](012.png)
+![输入图片说明](015.png)
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
 
 
-#### 特技
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+
+
+
+
